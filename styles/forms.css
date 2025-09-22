@@ -1,0 +1,177 @@
+@import url(style.css);
+
+/* CAMBIAR EL COVER */
+
+h2{
+    color: var(--color-text-title);
+  
+}
+
+/* h2:hover{
+    color: var(--color-text-white);
+    font-weight: 600;
+} */
+
+.form_wrapper {
+    position: relative; /*  */
+    width: 100%;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+  }
+  
+  .decorative-box {
+    position: absolute;
+    top: 10px;
+    left: 400px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-secondary); 
+    border-radius: 16px;
+  /*   transform: rotate(-2deg); */
+   /*  z-index: 0; */
+  }
+
+  .decorative-box2 { 
+    position: absolute;
+    top: -10px;
+    left: 0px;
+    /* bottom: ; */
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-secondary); 
+    border-radius: 16px;
+}
+.decorative-box3 {
+    position: absolute;
+    top: 10px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--btn-primary);
+    border-radius: 16px;
+}
+.decorative-box4 {
+    position: absolute;
+    top: 10px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--btn-secondary); 
+    border-radius: 16px;
+}
+
+    .form_wrapper .container {
+    position: relative;
+    background-color:var(--color-tertiary);
+    border-radius: 12px;
+    padding: 40px;
+    z-index: 1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  .container2 {
+    position: relative;
+    top: 15px;
+    left: 450px;
+    background-color:var(--color-tertiary);
+    border-radius: 12px;
+    padding: 40px;
+    z-index: 1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  .decorative-box5 {
+    position: absolute;
+    top: 15px;
+    left: 450px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--btn-secondary); 
+    border-radius: 16px;
+}
+
+.header-image {
+  background-image: url('../img/fondo.jpg'); 
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+}
+.header-overlay {
+  background-color: rgba(0, 0, 0, 0.4); /* oscurece para que el texto se lea mejor */
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.header-overlay h1,
+.header-overlay p {
+  margin: 0;
+  color: var(---color-text-gray); 
+}
+.horario-box {
+  /* background-color: #111827; */
+  border: 2px solid var(--color--primary);
+  border-radius: 12px;
+  color: var(---color-text-gray)
+}
+/* VIEW CLIENTES */
+
+/* Cartas mejor valorados */
+.card--vet{
+  background-color: white;
+  color: var(--color-text-gray);
+/*    box-shadow: 0 0 30px rgba(0, 0, 0, .2); */
+  border-radius: 30px;
+  margin: 20px;
+  height: 30vh;
+  justify-content: center;
+  align-items: center;
+  /* width: 20vw; */
+ /*  width: 20vw; */
+  /* display: flex;
+  
+  align-items: center; */
+}
+.img-card--vet {
+  display: block;
+  margin:  auto;
+  width: 70%; /* o un tamaño específico como 80%, 200px, etc. */
+  height: 200px;
+  object-fit: cover; /* si querés que recorte bien la imagen */
+  border-radius: 0.5rem 0.5rem 0.5rem 0.5rem; 
+  margin-top: 0px;
+}
+
+/* banner y cartas pasos */
+.banner__paws{
+  background-image: url('../img//close-up-hand-holding-dog-paw.jpg');
+  background-size: cover;
+  height: 90vh;
+  background-position: center;
+}
+
+.card .card-title {
+  position: relative;
+  display: inline-block;
+}
+
+.card .card-title::after { /* Creamos el pseudoelemento para invisibilizar el width */
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: var(--btn-primary);
+  transition: all 0.3s ease;
+}
+
+.card:hover .card-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--btn-secondary);
+  transition: all 0.3s ease;
+}
+

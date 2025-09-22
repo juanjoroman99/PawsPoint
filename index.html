@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+    <!-- link de bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Link a la carpeta CSS -->
+    <link rel="stylesheet" href="styles/style.css" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+
+<body>
+    <main class="flex-fill"> <!-- Para que quede el footer pegado abajo -->
+        <nav class="navbar navbar-expand-lg fixed-top">
+
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html"><img src="img/logo.png"> Paws Point</a>
+                <button class="navbar-toggler sticky-top" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="views/faq.html">Contacto</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Servicios
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="views/cliente/clientes.html">Cliente</a></li>
+                                <li><a class="dropdown-item" href="views/veterinario/veterinario.html">Veterinario</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="views/login.html">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container-fluid" style="margin-top: 80px;">
+
+            <!-- //Carrousel -->
+            <div class="container">
+                <div id="carouselExampleCaptions" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="img/dog-sitting-near-girl.jpg" class="d-block w-100" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Compromiso</h5>
+                                <p></p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/pexels-anntarazevich-14751278.jpg" class="d-block w-100" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Seguridad</h5>
+                                <p></p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/pexels-107012008-10451055.jpg" class="d-block w-100" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Cercanía</h5>
+                                <p></p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Servicios -->
+            <div class="container py-5">
+                <div class="row">
+
+                    <!-- Cliente -->
+                    <div class="client col-md-6 text-center mb-4">
+                        <h1>Clientes</h1>
+                        <img src="img/close-up-hand-holding-dog-paw.jpg" class="img-fluid rounded shadow" alt="Imagen 1"
+                            style="max-width: 100%;">
+                        <a href="views/cliente/clientes.html" class="btn btn-primary mt-3">Ver más</a>
+                    </div>
+
+                    <!-- Veterinario -->
+                    <div class="vet col-md-6 text-center mb-4">
+                        <h1>Veterinarios</h1>
+                        <img src="img/close-up-veterinary-doctor-taking-care-pet.jpg" class="img-fluid rounded shadow"
+                            alt="Imagen 2" style="max-width: 100%;">
+                        <a href="views/veterinario/veterinario.html" class="btn btn-primary mt-3">Ver más</a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- ABOUT US -->
+            <div class="bg__us d-flex justify-content-center ">
+                <!-- aniadir aligne-items-center si al final se centra -->
+                <a href="views/about_us.html" alt="about us" class="ab__us mt-5 h-50">
+                    <h1>QUIÉNES SOMOS</h1>
+                </a>
+            </div>
+
+            <!-- ACORDEON -->
+            <div class="container py-5">
+                <div class="row justify-content-between align-items-center">
+
+                    <!-- Columna acordeon-->
+
+                    <h1 id="FAQ" class="text-center mb-4">PREGUNTAS FRECUENTES</h1>
+                    <div class="col-12 col-md-9 order-2 order-md-1 d-flex flex-column justify-content-center">
+                        <div class="accordion" id="accordionExample">
+                            <!-- La imagen crece a lo alto del contenedor -->
+                            <!-- Primero -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingOne">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                        <strong>¿Cómo reservo una cita para mi mascota?</strong>
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show"
+                                    data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        Puedes reservar una cita seleccionando el servicio que necesitas, eligiendo el
+                                        día y
+                                        la
+                                        hora disponibles...
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Segundo -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingTwo">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        <strong>¿Cómo consulto el historial médico de mi mascota?</strong>
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                    data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        La aplicación te permite acceder al historial veterinario de tus mascotas,
+                                        incluyendo
+                                        información sobre vacunas, consultas previas y tratamientos realizados
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Tercero -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingThree">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseThree" aria-expanded="false"
+                                        aria-controls="collapseThree">
+                                        <strong>¿Recibiré recordatorios de mis próximas citas?</strong>
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse"
+                                    aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        Sí, la mayoría de las aplicaciones envían recordatorios automáticos por correo
+                                        electrónico o WhatsApp para ayudarte a no olvidar tus próximas citas
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Cuarto -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingFour">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseFour" aria-expanded="false"
+                                        aria-controls="collapseFour">
+                                        <strong>¿Cómo puedo cancelar una cita que ya he reservado?</strong>
+                                    </button>
+                                </h2>
+                                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                                    data-bs-parent="#accordionExample">
+                                    <div class="acordion-body">
+                                        Para cancelar una cita que ya has reservado en una aplicación de gestión de
+                                        citas
+                                        veterinarias, generalmente debes seguir estos pasos
+                                    </div>
+
+                                </div>
+                            </div>
+                            <!-- Quinto -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingFive">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseFive" aria-expanded="false"
+                                        aria-controls="collapsFive">
+                                        <strong>¿Puedo reprogramar una cita para una fecha diferente?</strong>
+                                    </button>
+                                </h2>
+                                <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                                    data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        Ingresa a la plataforma o aplicación con tu usuario y contraseña.
+
+                                        Ve a la sección de "Tus citas" o "Mis citas" donde aparece el historial de tus
+                                        reservas.
+
+                                        Selecciona la cita que cancelaste y busca la opción "Reagendar" o "Reprogramar".
+
+                                        Haz clic en esa opción y elige una nueva fecha y hora disponibles para tu cita.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna imagen-->
+                    <div
+                        class="col-12 col-md-3 order-1 order-md-2 mt-5 d-flex align-items-center justify-content-center ">
+                        <img src="img/dosperritos.jpg" alt="Mascota" class="img-fluid rounded shadow"
+                            style="max-width: 100%; max-height: 400px;">
+                        <!-- style="object-fit: contain; max-height: 100%;" por si lo aniado con el h-100 -->
+                    </div>
+                </div>
+                <a href="views/faq.html" class="btn btn-primary mt-3">Ver más</a>
+            </div>
+
+
+            <!-- //Cards -->
+            <div class="clientes"> <!-- div para que lo que este dentro le cambiemos el color -->
+                <div class="container p-5">
+                    <div class="row justify-content-between">
+                        <h3 class="col-12 text-center" id="Team">NUESTROS CLIENTES</h3>
+                        <div class="col-sm-12 col-lg-3">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <img src="img/dueno0.jpg" class="img-card" />
+                                    <h5 class="card-title">Mariale</h5>
+                                    <!-- <p class="card-text">"Me encanta la aplicación, se la he recomendado a mis conocidos"</p> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-12 col-lg-3">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <img src="./img/dueno1.jpg" class="img-card " />
+                                    <h5 class="card-title">Migue</h5>
+                                    <!-- <p class="card-text">...</p> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-12 col-lg-3">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <img src="./img/dueno2.jpg" class="img-card" />
+                                    <h5 class="card-title">Nora</h5>
+                                    <!--   <p class="card-text">...</p> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-12 col-lg-3">
+                            <div class="card">
+                                <div class="card-body text-center">
+                                    <img src="./img/dueno3.jpg" class="img-card" />
+                                    <h5 class="card-title">Fran</h5>
+                                    <!--  <p class="card-text">...</p> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </main>
+
+    <!--   //Footer -->
+
+    <!-- poner el footer a lo ancho de la pantalla -->
+
+    <footer class="footer text-center text-lg-start ">
+
+        <div class="container">
+            <div class="row justify-content-center ">
+                <!-- he cambiado el mb con respecto al otro para centrar el contenido -->
+                <div
+                    class="col-12 col-md-3 text-md-end text-center justify-content-start d-flex align-items-center  mt-3">
+                    <a href="index.html">
+                        <img src="img/logo.png" alt="Logo" style="max-width: 120px;">
+                    </a>
+                    <h5 class="mt-2">© PAWS POINT 2025</h5>
+                </div>
+                <div class="col-md-3 mb-5 mt-3">
+                    <h2>Información</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="views/about_us.html">¿Quiénes somos?</a></li>
+                        <li><a href="views/politica_privacidad.html">Política de privacidad</a></li>
+                        <li><a href="views/faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <!-- PROBAR MAPA  -->
+                <div class="col-md-3 mb-5 mt-3">
+                    <h2>Servicios</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="views/cliente/clientes.html">Clientes</a></li>
+                        <li><a href="views/veterinario/veterinario.html">Veterinarios</a></li>
+                    </ul>
+
+                </div>
+                <div class="col-md-3 mb-5 mt-3">
+                    <h2>Conecta con nosotros</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="views/faq.html">Email</a></li>
+                        <li>Social media</li>
+
+                        <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
